@@ -286,7 +286,18 @@ def build_html_report(data: Dict[str, Any]) -> str:
     letter-spacing: 0.8px;
     text-transform: uppercase;
   }}
-  .cover h1 {{ font-size: 29pt; line-height: 1.15; margin: 16px 0 12px 0; font-weight: 800; }}
+  .cover-links {{
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.32);
+    border-radius: 7px;
+    padding: 11px 14px;
+    margin: 16px 0 6px 0;
+    font-size: 9pt;
+    line-height: 1.55;
+  }}
+  .cover-links a {{ color: #7DD3FC; text-decoration: none; word-break: break-all; }}
+  .cover-links strong {{ color: #FFFFFF; }}
+  .cover h1 {{ font-size: 27pt; line-height: 1.15; margin: 14px 0 10px 0; font-weight: 800; }}
   .cover h2 {{ font-size: 14pt; font-weight: 400; color: #E2E8F0; margin: 0 0 22px 0; }}
   .cover-grid {{
     display: grid;
@@ -381,6 +392,11 @@ def build_html_report(data: Dict[str, Any]) -> str:
 <div class="cover">
   <div>
     <span class="badge">MySivi AI · AI Engineer Intern Assignment</span>
+    <div class="cover-links">
+      <div><strong>Colab Notebook (Public):</strong> <a href="https://colab.research.google.com/github/mukeshahirwar9644/mysivi-hindi-stt/blob/main/notebooks/MySivi_Hindi_STT_FineTuning.ipynb">https://colab.research.google.com/github/mukeshahirwar9644/mysivi-hindi-stt/blob/main/notebooks/MySivi_Hindi_STT_FineTuning.ipynb</a></div>
+      <div><strong>Demo Video (Real Hindi Audio):</strong> <span style="color:#FDE68A;">[ADD PUBLIC VIDEO LINK BEFORE SENDING]</span></div>
+      <div><strong>GitHub Repository (Code &amp; Results):</strong> <a href="https://github.com/mukeshahirwar9644/mysivi-hindi-stt">https://github.com/mukeshahirwar9644/mysivi-hindi-stt</a></div>
+    </div>
     <h1>Fine-Tuning OpenAI Whisper Small for Hindi Speech-to-Text</h1>
     <h2>An End-to-End, Reproducible ASR Pipeline with Script-Preserving Devanagari Normalization, Leakage-Free Benchmarking, and Linguistic Error Analysis</h2>
   </div>
@@ -635,7 +651,14 @@ def build_docx_report(data: Dict[str, Any], out_path: Path) -> None:
     # Cover Page
     p = doc.add_paragraph()
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    p.add_run("\n\n\nMYSIVI AI — AI ENGINEER INTERN ASSIGNMENT\n").bold = True
+    p.add_run("MYSIVI AI — AI ENGINEER INTERN ASSIGNMENT\n").bold = True
+    links_p = doc.add_paragraph()
+    links_p.add_run("Colab Notebook (Public): ").bold = True
+    links_p.add_run("https://colab.research.google.com/github/mukeshahirwar9644/mysivi-hindi-stt/blob/main/notebooks/MySivi_Hindi_STT_FineTuning.ipynb\n")
+    links_p.add_run("Demo Video (Real Hindi Audio): ").bold = True
+    links_p.add_run("[ADD PUBLIC VIDEO LINK BEFORE SENDING]\n")
+    links_p.add_run("GitHub Repository (Code & Results): ").bold = True
+    links_p.add_run("https://github.com/mukeshahirwar9644/mysivi-hindi-stt\n")
     t = doc.add_paragraph()
     t.alignment = WD_ALIGN_PARAGRAPH.CENTER
     run_t = t.add_run("Fine-Tuning OpenAI Whisper Small\nfor Hindi Speech-to-Text")
