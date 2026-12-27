@@ -9,10 +9,10 @@ Dear MySivi AI Team,
 Thank you for the opportunity to work on the Hindi Speech-to-Text fine-tuning assignment. I have completed and documented an end-to-end, reproducible project built around **OpenAI Whisper Small (`openai/whisper-small`)** and **Google FLEURS Hindi (`hi_in`)**.
 
 ### Submission Links & Deliverables
-- **Public Google Colab Notebook:** `<PASTE_PUBLIC_COLAB_LINK>`
+- **Public Google Colab Notebook:** https://colab.research.google.com/github/mukeshahirwar9644/mysivi-hindi-stt/blob/main/notebooks/MySivi_Hindi_STT_FineTuning.ipynb
 - **Public Demo Video (Gradio + Real Hindi Audio):** `<PASTE_PUBLIC_VIDEO_LINK>`
 - **GitHub Repository (Source Code, Tests, Configs, Results):** https://github.com/mukeshahirwar9644/mysivi-hindi-stt
-- **Research Report (PDF):** `<ATTACHED / PASTE_LINK>` (`MySivi_Hindi_STT_Research_Report.pdf`)
+- **Research Report (PDF):** https://github.com/mukeshahirwar9644/mysivi-hindi-stt/blob/main/reports/MySivi_Hindi_STT_Research_Report.pdf (also attached)
 
 ### Project Highlights
 - **Model Selection & Research:** Benchmarked `whisper-base`, `whisper-small`, `whisper-medium`, `whisper-large-v3-turbo`, `indicwav2vec-hindi`, and `indicconformer-hindi` across accuracy, VRAM, fine-tuning complexity, license, and inference speed before selecting `openai/whisper-small` (244M, MIT License).
