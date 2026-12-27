@@ -1,0 +1,18 @@
+{
+  "purpose": "End-to-end training loop + checkpoint save/reload verification on CPU (NOT a full fine-tune)",
+  "shard_used": "train",
+  "samples_tested": 6,
+  "batch_size": 2,
+  "steps_completed": 3,
+  "losses": [
+    0.7982,
+    0.7683,
+    0.581
+  ],
+  "first_loss": 0.7982,
+  "last_loss": 0.581,
+  "total_time_sec": 37.63,
+  "sec_per_step": 12.54,
+  "est_2000_steps_cpu_hours": 6.97,
+  "checkpoint_reload_ok": true
+}

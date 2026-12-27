@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Large datasets and model weights (never commit to Git)
+data_cache/
+checkpoints/
+outputs/
+results/split_manifest.json
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.parquet
+*.tar.gz
+*.zip
+
+# Audio files (keep small sample manifest/docs only if desired)
+sample_audio/*.wav
+sample_audio/*.mp3
+sample_audio/*.flac
+!sample_audio/README.md
+
+# Secrets & OS
+.env
+.DS_Store
+Thumbs.db
+desktop.ini
+wandb/
+runs/
+tensorboard/

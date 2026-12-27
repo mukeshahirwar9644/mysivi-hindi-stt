@@ -1,0 +1,86 @@
+{
+  "dataset": "google/fleurs (hi_in)",
+  "license": "CC BY 4.0",
+  "splits": {
+    "train": {
+      "split": "train",
+      "raw_rows_inspected": 2120,
+      "kept_rows": 2115,
+      "dropped_rows": 5,
+      "drop_reasons": {
+        "decode_error": 0,
+        "empty_audio": 0,
+        "non_finite_samples": 0,
+        "too_short": 0,
+        "too_long": 5,
+        "silent_audio": 0,
+        "empty_transcription": 0,
+        "duplicate_audio": 0
+      },
+      "total_duration_hours": 6.6106,
+      "mean_duration_sec": 11.252,
+      "median_duration_sec": 10.68,
+      "min_duration_sec": 3.06,
+      "max_duration_sec": 29.82,
+      "unique_transcripts": 1309
+    },
+    "validation": {
+      "split": "validation",
+      "raw_rows_inspected": 239,
+      "kept_rows": 239,
+      "dropped_rows": 0,
+      "drop_reasons": {
+        "decode_error": 0,
+        "empty_audio": 0,
+        "non_finite_samples": 0,
+        "too_short": 0,
+        "too_long": 0,
+        "silent_audio": 0,
+        "empty_transcription": 0,
+        "duplicate_audio": 0
+      },
+      "total_duration_hours": 0.7125,
+      "mean_duration_sec": 10.733,
+      "median_duration_sec": 10.26,
+      "min_duration_sec": 3.6,
+      "max_duration_sec": 26.34,
+      "unique_transcripts": 126
+    },
+    "test": {
+      "split": "test",
+      "raw_rows_inspected": 418,
+      "kept_rows": 417,
+      "dropped_rows": 1,
+      "drop_reasons": {
+        "decode_error": 0,
+        "empty_audio": 0,
+        "non_finite_samples": 0,
+        "too_short": 0,
+        "too_long": 1,
+        "silent_audio": 0,
+        "empty_transcription": 0,
+        "duplicate_audio": 0
+      },
+      "total_duration_hours": 1.3336,
+      "mean_duration_sec": 11.513,
+      "median_duration_sec": 10.5,
+      "min_duration_sec": 3.84,
+      "max_duration_sec": 26.82,
+      "unique_transcripts": 264
+    }
+  },
+  "cross_split_audio_duplicates_removed": 0,
+  "leakage_report": {
+    "audio_fingerprint_overlap": {
+      "test_vs_validation": 0,
+      "test_vs_train": 0,
+      "validation_vs_train": 0
+    },
+    "transcript_overlap": {
+      "test_vs_validation": 0,
+      "test_vs_train": 0,
+      "validation_vs_train": 0
+    },
+    "audio_leakage_detected": false
+  }
+}

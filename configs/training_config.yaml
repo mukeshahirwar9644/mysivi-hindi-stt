@@ -1,0 +1,85 @@
+# Reproducible Configuration for Hindi Speech-to-Text Fine-Tuning
+# Model: OpenAI Whisper Small (244M parameters, MIT License)
+# Primary Dataset: Google FLEURS Hindi (hi_in, CC BY 4.0)
+
+seed: 42
+
+model:
+  name_or_path: "openai/whisper-small"
+  language: "Hindi"
+  language_code: "hi"
+  task: "transcribe"
+  suppress_tokens: []
+  forced_decoder_ids: null
+  use_cache: false # Disabled during training with gradient checkpointing
+
+dataset:
+  name: "google/fleurs"
+  config: "hi_in"
+  cache_dir: "data_cache/fleurs_hi_in"
+  # split_mode:
+  #   "official"       -> Uses FLEURS official speaker-independent train/val/test splits
+  #   "ratio_80_10_10" -> Pools non-overlapping utterances and splits 80% / 10% / 10%
+  #                       preserving speaker independence when speaker IDs exist
+  split_mode: "official"
+  split_ratios:
+    train: 0.80
+    validation: 0.10
+    test: 0.10
+  deduplicate: true
+  verify_no_leakage: true
+
+preprocessing:
+  target_sample_rate: 16000
+  min_duration_sec: 0.5
+  max_duration_sec: 30.0
+  max_label_length: 448
+  remove_zero_width_chars: true
+  preserve_training_punctuation: true
+  strip_eval_punctuation: true
+  lowercase_latin_in_eval: true
+
+training:
+  # Full fine-tuning settings optimized for Google Colab T4 (16 GB VRAM)
+  output_dir: "checkpoints/whisper-small-hindi"
+  use_lora: false
+  lora:
+    r: 32
+    lora_alpha: 64
+    lora_dropout: 0.05
+    target_modules: ["q_proj", "v_proj", "k_proj", "out_proj"]
+  per_device_train_batch_size: 8
+  per_device_eval_batch_size: 8
+  gradient_accumulation_steps: 4 # Effective batch size = 32
+  learning_rate: 1.0e-5
+  weight_decay: 0.01
+  warmup_steps: 200
+  max_steps: 2000
+  num_train_epochs: null # Set integer to override max_steps
+  lr_scheduler_type: "linear"
+  fp16: true # Automatically disabled on CPU or non-CUDA devices
+  bf16: false
+  gradient_checkpointing: true
+  eval_steps: 250
+  save_steps: 250
+  logging_steps: 25
+  save_total_limit: 2
+  generation_max_length: 225
+  early_stopping_patience: 3
+  early_stopping_threshold: 0.05
+  metric_for_best_model: "wer"
+  greater_is_better: false
+  dataloader_num_workers: 2
+  resume_from_checkpoint: "auto" # "auto", null, or explicit checkpoint path
+
+evaluation:
+  batch_size: 8
+  generation_max_length: 225
+  num_beams: 1 # Greedy decoding for fair & fast baseline vs fine-tuned comparison
+  results_dir: "results"
+  save_predictions_csv: true
+
+inference:
+  max_audio_duration_sec: 300.0
+  chunk_length_sec: 30.0
+  device: "auto"

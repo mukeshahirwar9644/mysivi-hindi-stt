@@ -1,0 +1,62 @@
+{
+  "model": "openai/whisper-small",
+  "device": "cpu",
+  "invalid_audio_rejected": true,
+  "samples": [
+    {
+      "label": "Short utterance",
+      "record_id": "1791",
+      "file": "sample_audio\\heldout_test_1.wav",
+      "duration_sec": 4.14,
+      "inference_time_sec": 4.398,
+      "rtf": 1.062,
+      "reference": "चीज़ों पर कुछ बनाकर या खरोंच कर इस जगह को नुक़सान न पहुँचाएँ.",
+      "prediction": "चीजो पर पुज्बना करिया करोज कर इस जोगा करनुक्सान नों पोचाए.",
+      "wer_percent": 76.92
+    },
+    {
+      "label": "Normal read speech (1)",
+      "record_id": "1737",
+      "file": "sample_audio\\heldout_test_2.wav",
+      "duration_sec": 8.34,
+      "inference_time_sec": 4.718,
+      "rtf": 0.566,
+      "reference": "शेर प्राइड नामक बड़े समूहों में रहने वाली सबसे बड़ी सामाजिक बिल्लियाँ हैं.",
+      "prediction": "सेर प्राइड नामोग बड़े समुम में रहने बाली सबसे बड़ी समजग भिल्या है.",
+      "wer_percent": 53.85
+    },
+    {
+      "label": "Normal read speech (2)",
+      "record_id": "1719",
+      "file": "sample_audio\\heldout_test_3.wav",
+      "duration_sec": 10.5,
+      "inference_time_sec": 7.042,
+      "rtf": 0.671,
+      "reference": "गंभीर मौसम किसी भी खतरनाक मौसमी घटना के लिए वर्गीय शब्द है जिसमें नुकसान, गंभीर सामाजिक व्यवधान, या मानव जीवन की हानि की संभावना है।",
+      "prediction": "गंबीर मुसम किसी भी खटनाक मुसम लिए वर्गी ये सब दै, जिस में नुक्सान गंबीर सामाजिक वेवदान या मानव जीवन की हानी की संबावना है.",
+      "wer_percent": 64.0
+    },
+    {
+      "label": "Longer utterance",
+      "record_id": "1859",
+      "file": "sample_audio\\heldout_test_4.wav",
+      "duration_sec": 13.92,
+      "inference_time_sec": 12.027,
+      "rtf": 0.864,
+      "reference": "मध्य युग के अंत में पश्चिमी यूरोप ने अपनी शैली विकसित करना शुरू कर दिया. धर्मयुद्ध के परिणामस्वरूप उस समय के सबसे बड़े विकास में से एक लोगों ने कपड़ों को बाँधने के लिए बटन का उपयोग करना शुरू किया",
+      "prediction": "मद्यो युग के अन्त में पस्टीमी युरुप ने अपनी सेली विखसिट करना सुरुकर दर्म युध के परेडाम स्वरुप उस समय के सबसे बढ़े विकास में से एक लोगो ने कप्डो को बाहने के लिया बटन का अप्योख सर चुए चूरु किया.",
+      "wer_percent": 52.5
+    },
+    {
+      "label": "Speech with numerals",
+      "record_id": "1718",
+      "file": "sample_audio\\heldout_test_5.wav",
+      "duration_sec": 15.0,
+      "inference_time_sec": 8.822,
+      "rtf": 0.588,
+      "reference": "ऐसी कोई वैश्विक परिभाषा नहीं है जिसके लिए निर्मित सामान एंटीक होते हैं. कुछ कर एजेंसियाँ 100 साल से पुराने सामान को एंटीक के तौर पर परिभाषित करती हैं.",
+      "prediction": "अएजेई कोई वैस्पिक परिवाशा नहीं है, जिसके लिए निरमिद समान अंटिक होते है, पुचकर अजंश्या स्वाव साल से पुरानि समान को अंटिक के तोर पर परिवाशित करती है.",
+      "wer_percent": 58.62
+    }
+  ]
+}
