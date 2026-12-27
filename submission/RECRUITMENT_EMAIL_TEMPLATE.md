@@ -11,7 +11,7 @@ Thank you for the opportunity to work on the Hindi Speech-to-Text fine-tuning as
 ### Submission Links & Deliverables
 - **Public Google Colab Notebook:** `<PASTE_PUBLIC_COLAB_LINK>`
 - **Public Demo Video (Gradio + Real Hindi Audio):** `<PASTE_PUBLIC_VIDEO_LINK>`
-- **GitHub Repository (Source Code, Tests, Configs, Results):** `<PASTE_GITHUB_REPO_LINK>`
+- **GitHub Repository (Source Code, Tests, Configs, Results):** https://github.com/mukeshahirwar9644/mysivi-hindi-stt
 - **Research Report (PDF):** `<ATTACHED / PASTE_LINK>` (`MySivi_Hindi_STT_Research_Report.pdf`)
 
 ### Project Highlights
