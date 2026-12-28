@@ -2,6 +2,12 @@
 
 End-to-end, reproducible Hindi Speech-to-Text (ASR) fine-tuning and evaluation project built for the **MySivi AI Engineer Intern** assignment.
 
+### Quick Submission Links (Public — No Login Required)
+- **Google Colab Notebook:** [Open in Colab](https://colab.research.google.com/github/mukeshahirwar9644/mysivi-hindi-stt/blob/main/notebooks/MySivi_Hindi_STT_FineTuning.ipynb)
+- **Demo Video (Real Hindi Audio):** [Watch on Google Drive](https://drive.google.com/file/d/1tx_jsMymjrACasAjDRKXRV7ljUY106sk/view?usp=sharing)
+- **Research Report (PDF):** [`reports/MySivi_Hindi_STT_Research_Report.pdf`](reports/MySivi_Hindi_STT_Research_Report.pdf)
+- **GitHub Repository:** https://github.com/mukeshahirwar9644/mysivi-hindi-stt
+
 ## Overview
 
 - **Base Model:** `openai/whisper-small` (`241.73M` PyTorch parameters / ~244M reported, **MIT License**)

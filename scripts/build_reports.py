@@ -394,7 +394,7 @@ def build_html_report(data: Dict[str, Any]) -> str:
     <span class="badge">MySivi AI · AI Engineer Intern Assignment</span>
     <div class="cover-links">
       <div><strong>Colab Notebook (Public):</strong> <a href="https://colab.research.google.com/github/mukeshahirwar9644/mysivi-hindi-stt/blob/main/notebooks/MySivi_Hindi_STT_FineTuning.ipynb">https://colab.research.google.com/github/mukeshahirwar9644/mysivi-hindi-stt/blob/main/notebooks/MySivi_Hindi_STT_FineTuning.ipynb</a></div>
-      <div><strong>Demo Video (Real Hindi Audio):</strong> <span style="color:#FDE68A;">[ADD PUBLIC VIDEO LINK BEFORE SENDING]</span></div>
+      <div><strong>Demo Video (Real Hindi Audio):</strong> <a href="https://drive.google.com/file/d/1tx_jsMymjrACasAjDRKXRV7ljUY106sk/view?usp=sharing">https://drive.google.com/file/d/1tx_jsMymjrACasAjDRKXRV7ljUY106sk/view?usp=sharing</a></div>
       <div><strong>GitHub Repository (Code &amp; Results):</strong> <a href="https://github.com/mukeshahirwar9644/mysivi-hindi-stt">https://github.com/mukeshahirwar9644/mysivi-hindi-stt</a></div>
     </div>
     <h1>Fine-Tuning OpenAI Whisper Small for Hindi Speech-to-Text</h1>
@@ -656,7 +656,7 @@ def build_docx_report(data: Dict[str, Any], out_path: Path) -> None:
     links_p.add_run("Colab Notebook (Public): ").bold = True
     links_p.add_run("https://colab.research.google.com/github/mukeshahirwar9644/mysivi-hindi-stt/blob/main/notebooks/MySivi_Hindi_STT_FineTuning.ipynb\n")
     links_p.add_run("Demo Video (Real Hindi Audio): ").bold = True
-    links_p.add_run("[ADD PUBLIC VIDEO LINK BEFORE SENDING]\n")
+    links_p.add_run("https://drive.google.com/file/d/1tx_jsMymjrACasAjDRKXRV7ljUY106sk/view?usp=sharing\n")
     links_p.add_run("GitHub Repository (Code & Results): ").bold = True
     links_p.add_run("https://github.com/mukeshahirwar9644/mysivi-hindi-stt\n")
     t = doc.add_paragraph()
